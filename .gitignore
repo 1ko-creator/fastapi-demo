@@ -1,0 +1,25 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# PyCharm / IDE
+.idea/
+*.iml
+
+# 环境变量与本地配置
+.env
+.env.local
+
+# 打包与测试产物
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
